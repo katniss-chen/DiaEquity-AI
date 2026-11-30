@@ -1,0 +1,6 @@
+Scenario,Spearman Correlation,Top 10 Overlap,Top 10 Retention (%)
+Default,1.0,10,100.0
+Disease Focus,0.9641845395276248,10,100.0
+Access Focus,0.9014085303447535,8,80.0
+Equity Focus,0.9618548947984462,9,90.0
+Equal Weights,0.9921176583677785,10,100.0
